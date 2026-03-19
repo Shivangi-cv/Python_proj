@@ -1,0 +1,14 @@
+Concurrency 
+ 1- threading.thread
+ 2- asyncio
+
+Parallelism
+ 1- multiprocessing.Process
+ 2- concurrent.futures.ProcessPoolExecutor
+
+Memory management are not thread safe to avoid the race condition
+when two threads tries to access same object in the Memory
+the race condition appears, 
+python uses GIL(Global Interpreter Lock)
+which provide mutex so that no two thread can 
+change the memory at the same time.
